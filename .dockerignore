@@ -1,0 +1,5 @@
+node_modules
+**/node_modules
+server/data
+server/storage/*
+.env

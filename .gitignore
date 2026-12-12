@@ -1,0 +1,8 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+server/data/
+server/storage/*
+!server/storage/.gitkeep
+.env
+dist/
